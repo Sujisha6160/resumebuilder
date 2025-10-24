@@ -1,0 +1,161 @@
+{
+  "all-resumes": [
+    {
+      "id": "1dbe",
+      "professionalData": {
+        "name": "Sujisha Sureshbabu",
+        "jobTitle": "Web Developer",
+        "location": "Thrissur",
+        "email": "sujishats8454@gmail.com",
+        "phone": "9778006160",
+        "github": "sujishats8454@gmail.com",
+        "linkedin": "sujishats8454@gmail.com",
+        "portfolio": "sujishats8454@gmail.com"
+      },
+      "educationData": {
+        "course": "BCA",
+        "college": "JOHN MATHAI",
+        "university": "CALICUT",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "MEARN FULL STACK",
+        "company": "LUMINAR",
+        "jobLocation": "Kakkanad",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "REACT",
+        "JAVASCRIPT"
+      ],
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged."
+    },
+    {
+      "id": "05d2",
+      "professionalData": {
+        "name": "Sujisha ",
+        "jobTitle": "Developer",
+        "location": "Thrissur",
+        "email": "vavasuji8454@gmail.com",
+        "phone": "9778006160",
+        "github": "sujishats8454@gmail.com",
+        "linkedin": "sujishats8454@gmail.com",
+        "portfolio": "sujishats8454@gmail.com"
+      },
+      "educationData": {
+        "course": "BCA",
+        "college": "Developer",
+        "university": "Developer",
+        "year": "Developer"
+      },
+      "experience": {
+        "jobRole": "Developer",
+        "company": "Developer",
+        "jobLocation": "DeveloperDeveloper",
+        "duration": "Developer"
+      },
+      "skill": [
+        "MONGODB",
+        "CSS",
+        "ANGULAR"
+      ],
+      "summary": "DeveloperDeveloperDeveloperDeveloperDeveloperDeveloperDeveloperDeveloper"
+    },
+    {
+      "id": "6b9b",
+      "professionalData": {
+        "name": "Sujisha ",
+        "jobTitle": "Developer",
+        "location": "Thrissur",
+        "email": "sujishats8454@gmail.com",
+        "phone": "9778006160",
+        "github": "sujishats8454@gmail.com",
+        "linkedin": "sujishats8454@gmail.com",
+        "portfolio": "sujishats8454@gmail.com"
+      },
+      "educationData": {
+        "course": "BCA",
+        "college": "JMC",
+        "university": "Calicut university",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "Internship",
+        "company": "Luminar",
+        "jobLocation": "Kochi",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "HTML",
+        "CSS",
+        "REACT"
+      ],
+      "summary": "npm install --save html2canvasnpm install --save html2canvasnpm install --save html2canvasnpm install --save html2canvasnpm install --save html2canvasnpm install --save html2canvasnpm install --save html2canvas"
+    },
+    {
+      "id": "15a0",
+      "professionalData": {
+        "name": "Sujisha Sureshbabu",
+        "jobTitle": " Web Developer",
+        "location": "Thrissur",
+        "email": "sujishats8454@gmail.com",
+        "phone": "9778006160",
+        "github": "sujishats8454@gmail.com",
+        "linkedin": "sujishats8454@gmail.com",
+        "portfolio": "sujishats8454@gmail.com"
+      },
+      "educationData": {
+        "course": "BCA",
+        "college": "JMC",
+        "university": "Calicut university",
+        "year": "2025"
+      },
+      "experience": {
+        "jobRole": "Internship",
+        "company": "Luminar",
+        "jobLocation": "Kochi",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "CSS",
+        "REACT",
+        "HTML"
+      ],
+      "summary": "InternshipInternshipInternshipInternshipInternshipInternshipInternshipInternshipInternsh"
+    },
+    {
+      "id": "bb85",
+      "professionalData": {
+        "name": "SUJISHA",
+        "jobTitle": "DeveloperDeveloper",
+        "location": "Developer",
+        "email": "Developer",
+        "phone": "Developer",
+        "github": "Developer",
+        "linkedin": "Developer",
+        "portfolio": "Developer"
+      },
+      "educationData": {
+        "course": "Developer",
+        "college": "Developer",
+        "university": "Developer",
+        "year": "Developer"
+      },
+      "experience": {
+        "jobRole": "Internship",
+        "company": "Luminar",
+        "jobLocation": "Kochi",
+        "duration": "6 Months"
+      },
+      "skill": [
+        "MONGODB",
+        "REACT",
+        "HTML",
+        "CSS"
+      ],
+      "summary": "DeveloperDeveloperDeveloperDeveloperDeveloperDeveloperDeveloper"
+    }
+  ]
+}
